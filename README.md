@@ -1,13 +1,9 @@
-# disk_usage
+# disk-usage
 
-Disk usage analyzer — top directories by size
+Disk usage analyzer. Zero dependencies, single file, Python 3.8+.
 
 ## Usage
 
 ```bash
 python3 disk_usage.py --help
 ```
-
-## License
-
-MIT
