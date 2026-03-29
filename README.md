@@ -1,9 +1,3 @@
-# disk-usage
-
-Disk usage analyzer. Zero dependencies, single file, Python 3.8+.
-
-## Usage
-
-```bash
-python3 disk_usage.py --help
-```
+# disk_usage
+Disk usage analyzer — scan directories, display size tree.
+Single-file Python, zero dependencies.
